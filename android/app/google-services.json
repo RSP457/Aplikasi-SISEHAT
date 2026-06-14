@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "542856181121",
+    "project_id": "sisehat-aaf98",
+    "storage_bucket": "sisehat-aaf98.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:542856181121:android:b9f418839b16cbb0e56480",
+        "android_client_info": {
+          "package_name": "com.example.sisehat_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmu52b_9vFN6nV0La8eEVnGX53k8_ndGY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
